@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Raw data — large, downloaded via src/download_data.py (not committed)
+data/*.parquet
+data/*.csv
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Keep committed figures (README needs them) — they are force-added.
