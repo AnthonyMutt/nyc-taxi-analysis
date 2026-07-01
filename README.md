@@ -17,6 +17,18 @@ honest, visual story about how the city moves.
 | Fastest hour | **5 AM — 19.6 mph** |
 | Busiest pickup zone | **JFK Airport** (135,355 trips) |
 
+## 🕹️ Interactive dashboard
+
+Beyond the static analysis, the repo ships a **Streamlit dashboard** ([`app.py`](app.py))
+that lets you filter all 2.7M trips live — by hour, day of week, and payment type — and
+watch the demand heatmap, speed curve, and busiest zones update in real time.
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io/deploy?repository=AnthonyMutt/nyc-taxi-analysis&branch=main&mainModule=app.py)
+
+```bash
+streamlit run app.py     # after the setup steps below
+```
+
 ## 📊 The story in five charts
 
 **New York rides on a weekday-evening rhythm** — demand peaks Tuesday–Thursday
@@ -58,7 +70,7 @@ This drops ~8.6% of rows and is reported transparently at runtime.
 
 ## 🛠️ Tech
 
-`Python` · `pandas` · `pyarrow` (Parquet) · `matplotlib` · `seaborn`
+`Python` · `pandas` · `pyarrow` (Parquet) · `matplotlib` · `seaborn` · `streamlit` · `plotly`
 
 Skills shown: loading columnar Parquet at scale, defensive data cleaning, feature
 engineering (trip duration, speed, tip %), joining reference tables (taxi zones),
